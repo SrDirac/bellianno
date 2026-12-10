@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Front-end
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+*.log
+
+# Back-end
+backend/target/
+backend/HELP.md
+
+# Variables de entorno
+.env
+.env.*
