@@ -20,3 +20,12 @@ backend/HELP.md
 # Variables de entorno
 .env
 .env.*
+
+# Documentos privados (no se suben)
+DIARIO.md
+BRAND.md
+marca/
+backend/capturas-bd/
+
+# Archivos temporales de herramientas
+.playwright-mcp/
